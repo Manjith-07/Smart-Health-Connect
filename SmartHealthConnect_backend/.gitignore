@@ -1,0 +1,135 @@
+# Byte-compiled / optimized / DLL files
+_pycache_/
+*.py[cod]
+*$py.class
+__pycache__/
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+sb/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# mypy / Pyright / Pyre
+.mypy_cache/
+.pytype/
+.pyre/
+
+# pytest
+.cache/
+.pytest_cache/
+
+# pipenv / poetry / poetry lock
+Pipfile.lock
+poetry.lock
+
+# pyenv
+.python-version
+
+# local dev artifacts
+*.log
+*.sqlite3
+.DS_Store
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Test coverage reports
+htmlcov/
+.coverage
+coverage.xml
+.cache
+
+# Sphinx docs
+docs/_build/
+
+# dotenv
+.env
+.env.*
+
+# Jupyter runtime
+~/.local/share/jupyter/runtime/
+
+# Docker
+*.pid
+*.db
+test.json# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+sb/
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# mypy / Pyright / Pyre
+.mypy_cache/
+.pytype/
+.pyre/
+
+# pytest
+.cache/
+.pytest_cache/
+test.json
+
+# pipenv / poetry / poetry lock
+Pipfile.lock
+poetry.lock
+
+# pyenv
+.python-version
+
+# local dev artifacts
+*.log
+*.sqlite3
+.DS_Store
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Test coverage reports
+htmlcov/
+.coverage
+coverage.xml
+.cache
+
+# Sphinx docs
+docs/_build/
+
+# dotenv
+.env
+.env.*
+
+# Jupyter runtime
+~/.local/share/jupyter/runtime/
+
+# Docker
+*.pid
+*.db
+file
+run.ps1

@@ -1,0 +1,4 @@
+alchemical[aio]
+motor
+pymongo
+setuptools
